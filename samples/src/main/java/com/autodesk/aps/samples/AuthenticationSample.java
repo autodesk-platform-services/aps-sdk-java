@@ -72,7 +72,7 @@ public class AuthenticationSample {
 
     void getThreeLeggedToken() {
         try {
-            String code = "ue1c1.i-PO8aIVKr1kCg4T9JVVT-jzs8lTbn-BgzNLr8vc"; // You should set this in your .env
+            String code = "<authorization_code>"; // You should set this in your .env
             String redirectUri = "http://localhost:8080/api/auth/callback";
             ThreeLeggedToken response = authenticationClient.getThreeLeggedToken(
                     clientId, code, redirectUri,
@@ -86,8 +86,7 @@ public class AuthenticationSample {
 
     void getRefreshToken() {
         try {
-            String refreshToken = "ue1c1.j3kfrPjhTMX9gBTODSYHBSz8yfVyosOYlOjzHdFbeM"; // You should set this in your
-                                                                                      // .env
+            String refreshToken = "<refresh_token>"; // You should set this in your .env
             RefreshTokenOptionalParams params = new RefreshTokenOptionalParams.Builder()
                     .clientSecret(clientSecret)
                     .build();
